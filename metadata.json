@@ -1,0 +1,6 @@
+{
+  "name": "AI Corporate Boardroom",
+  "description": "Private executive governance and AI-assisted boardroom deliberation workspace for a single Chairman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
